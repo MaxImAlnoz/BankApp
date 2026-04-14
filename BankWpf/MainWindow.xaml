@@ -1,0 +1,12 @@
+﻿<Window x:Class="BankWpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Банковский счёт" Height="200" Width="400">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Баланс счёта:" FontSize="16" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="BalanceTextBlock" FontSize="24" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

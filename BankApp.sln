@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApp", "BankApp\BankApp.csproj", "{79207CD9-A8D5-4B96-971F-E98EEC15A39C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankWpf", "BankWpf\BankWpf.csproj", "{4F30061D-ADCB-4834-91AE-E0EC515D147A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTests", "BankTests\BankTests.csproj", "{5CD71AE8-0E40-4B5F-B20E-3411EF7A234F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79207CD9-A8D5-4B96-971F-E98EEC15A39C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79207CD9-A8D5-4B96-971F-E98EEC15A39C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79207CD9-A8D5-4B96-971F-E98EEC15A39C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79207CD9-A8D5-4B96-971F-E98EEC15A39C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F30061D-ADCB-4834-91AE-E0EC515D147A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F30061D-ADCB-4834-91AE-E0EC515D147A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F30061D-ADCB-4834-91AE-E0EC515D147A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F30061D-ADCB-4834-91AE-E0EC515D147A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CD71AE8-0E40-4B5F-B20E-3411EF7A234F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CD71AE8-0E40-4B5F-B20E-3411EF7A234F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CD71AE8-0E40-4B5F-B20E-3411EF7A234F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CD71AE8-0E40-4B5F-B20E-3411EF7A234F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7A743E5C-B020-45A0-B61F-9F7162B78D8C}
+	EndGlobalSection
+EndGlobal
